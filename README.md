@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hello!!!👋
+I am currently pursuing **Computer Science Engineering** in college and I am Game Developement so I am learning  **_Unity Game Developement_**
+
 
 <!--
 **ZOREN-XYLUS/ZOREN-XYLUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
