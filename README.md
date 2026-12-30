@@ -1,5 +1,5 @@
 ## Hello!!!👋
-I am currently pursuing **Computer Science Engineering** in college and I am Interested Game Developement so I am learning  **_Unity Game Engine_** for Game Developement. Once I get a pretty good setup I am planning to do **Unreal Engine** aswell.
+I am currently pursuing **Computer Science Engineering** in college and I am Interested in **Game Developement** so I am learning  **_Unity Game Engine_** for Game Developement. Once I get a pretty good setup I am planning to do **Unreal Engine** aswell.
 
 
 <!--
